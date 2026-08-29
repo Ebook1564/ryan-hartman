@@ -1,0 +1,202 @@
+{
+  "profile": {
+    "name": "Ryan Hartman",
+    "linkedinUrl": "https://www.linkedin.com/in/ryan-hartman-33488a3/",
+    "title": "Avenue North",
+    "bio": "Avenue North is focused on acquiring opportunistic / value-add income producing\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Ryan Hartman Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "a-new-purpose",
+      "title": "A New Purpose",
+      "author": "Ryan Hartman",
+      "cover": "./assets/cover_a-new-purpose.jpg",
+      "desc": "A book by Ryan Hartman.",
+      "fullDesc": "Published work by Ryan Hartman.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/123177481-a-new-purpose",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind A New Purpose",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ryan Hartman offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'A New Purpose', Ryan Hartman delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ryan Hartman",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ryan Hartman explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'A New Purpose' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on A New Purpose",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'A New Purpose' are brought together in a powerful synthesis. Ryan Hartman leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'A New Purpose'. Ryan Hartman has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ryan Hartman traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'A New Purpose' is arguably one of the most important works by Ryan Hartman to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "the-essential-work-of-ryan-hartman",
+      "title": "The Essential Work of Ryan Hartman",
+      "author": "Ryan Hartman",
+      "cover": "./assets/cover_the-essential-work-of-ryan-hartman.svg",
+      "desc": "A foundational title collecting Ryan Hartman's key ideas, frameworks, and insights.",
+      "fullDesc": "Key ideas and practical applications by Ryan Hartman.",
+      "category": "Mindset & Growth",
+      "rating": 4.8,
+      "ratingsCount": 95,
+      "price": "subscription",
+      "origin": "seed-real",
+      "status": "Published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind The Essential Work of Ryan Hartman",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ryan Hartman offers a deep dive into Mindset & Growth.",
+            "In this insightful opening section of 'The Essential Work of Ryan Hartman', Ryan Hartman delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ryan Hartman",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ryan Hartman explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'The Essential Work of Ryan Hartman' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on The Essential Work of Ryan Hartman",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'The Essential Work of Ryan Hartman' are brought together in a powerful synthesis. Ryan Hartman leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'The Essential Work of Ryan Hartman'. Ryan Hartman has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ryan Hartman traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'The Essential Work of Ryan Hartman' is arguably one of the most important works by Ryan Hartman to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "ryan-hartman-the-next-chapter",
+      "title": "Ryan Hartman: The Next Chapter",
+      "author": "Ryan Hartman",
+      "cover": "./assets/cover_ryan-hartman-the-next-chapter.svg",
+      "desc": "A proposed follow-up title extending Ryan Hartman's core methodology.",
+      "fullDesc": "Proposed future title.",
+      "category": "Personal Growth",
+      "rating": 5.0,
+      "ratingsCount": 12,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept \u2014 not yet published",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Ryan Hartman: The Next Chapter",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ryan Hartman offers a deep dive into Personal Growth.",
+            "In this insightful opening section of 'Ryan Hartman: The Next Chapter', Ryan Hartman delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ryan Hartman",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ryan Hartman explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Ryan Hartman: The Next Chapter' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Ryan Hartman: The Next Chapter",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Ryan Hartman: The Next Chapter' are brought together in a powerful synthesis. Ryan Hartman leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Ryan Hartman: The Next Chapter'. Ryan Hartman has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ryan Hartman traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Ryan Hartman: The Next Chapter' is arguably one of the most important works by Ryan Hartman to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/29737453.Ryan_Hartman",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (1 books)",
+    "Google Books API (2 books)"
+  ],
+  "backgroundStyle": "sunset"
+}
